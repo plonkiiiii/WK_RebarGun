@@ -1,0 +1,17 @@
+<Project>
+	<PropertyGroup>
+		<!-- Set this to where ever your ULTRAKILL folder is. -->
+		<ULTRAKILLPath>G:\Small Games\White Knuckle</ULTRAKILLPath>
+		<PluginName>WKRebarGun</PluginName>
+
+		<!-- You shouldn't need to touch these. If you do, ask me about it on discord @fredayddd321ewq -->
+		<ManagedPath>$(ULTRAKILLPath)\White Knuckle_Data\Managed</ManagedPath>
+		<PluginPath>$(ULTRAKILLPath)\BepInEx\plugins</PluginPath>
+		<PluginPath2>C:\Users\borislav\AppData\Roaming\r2modmanPlus-local\ULTRAKILL\profiles\Default\BepInEx\plugins</PluginPath2>
+
+		<!-- This is the path where the DLL is copied too, if you have it in a different folder or something then add the name of that folder onto here. -->
+		<CopyPath>$(PluginPath)\$(PluginName)</CopyPath>
+
+		<!-- <CustomPluginPath>$(PluginPath)\Plugin.dll or whatever</CustomPluginPath> -->
+	</PropertyGroup>
+</Project>

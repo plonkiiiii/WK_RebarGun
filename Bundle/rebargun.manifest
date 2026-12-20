@@ -1,0 +1,336 @@
+ManifestFileVersion: 0
+UnityVersion: 6000.3.9f1
+CRC: 10681523
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: c23b768f2e6274f23baf47bf3d2db5fe
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 96dfc27ef6853067f976943e2d3d97e3
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 583d3cc0639986c3cf715bb3750534fa
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 54
+  Script: {instanceID: 0}
+- Class: 59
+  Script: {instanceID: 0}
+- Class: 64
+  Script: {instanceID: 0}
+- Class: 65
+  Script: {instanceID: 0}
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 82
+  Script: {instanceID: 0}
+- Class: 83
+  Script: {instanceID: 0}
+- Class: 89
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+- Class: 95
+  Script: {instanceID: 0}
+- Class: 108
+  Script: {instanceID: 0}
+- Class: 114
+  Script: {fileID: 11500000, guid: 6fd728f29c40c574f5bde5a8c256438f, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 22cf168599f2fddd61020409e9a087df, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: d06ff527efda9b869e2b36c05277a538, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 69bd7ae2e3c65c6e900c49e488dfb287, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: ff69ac01ca1c394bbbfe8b12d44ae53f, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: a2ec89eed325d19e3fa90ffbbf027941, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: d7bd8d162695164403162c3089db99cd, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: d8aefe048dc7bfa611eff8897f78984a, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: c5676e5a2fcdd9a94c496e947730e539, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 5f2d6ce52371e78890a0693a2fe967e2, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 376cc3885aff96a436b2a4f7ab1e5d18, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: ca926323b0ad00deb8bc0bef46bf89e6, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: b0d2ef19ead0edc01755a41eafafd87a, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: fa9f61abda4060884d5a1e7f51f84327, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 4353b2f010ae42a3d37c9982bf7ad378, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 588d28ac6490f5a768139b65ea9a64fc, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 0af10a78d2dacd5361b5de0ee4456eac, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: a5d8e62547761dc65256f66ce75f1bea, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 6da92c0df41108cdde54449f4b359ebd, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 5c84b9d90a3acf7ec4b004e8b22c7483, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 04d7168225f225a5a1652589c8158696, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 55f7129b2778f2f2270b8ba1c28f0191, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 01e6dc922153ddb1ad70853c2d92ac75, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 92d8452b07e6d214aa5f8ddb2d1eb946, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 75280d5bb60068b2fabefd8e2004397e, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: d84abaa4cfa5c53ad7ead3a6f5a60eb7, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 657f5ccd577955548992f6b410317b5d, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 1020820f7fe00109305e9e9ab78e8bca, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: b998548965a1ac6e005ea1376c29f5f0, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: d41b4e4eacace16f467ba526901ddadd, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: eaade7f593e3b86cc8e84befc40c0e36, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 43404d0220a4fc32e0c939f642c394a2, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 5a860f9f4b8ca9ab6939d48aff6c2357, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 123bf9446ec0c46db3d8b82c8266db2b, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: c44b27683f863e15745378acae138651, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: c2b3e124d7feb43b3fe4f676046e5750, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 5b62db1f74a598975b3fc6bc803b44e1, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: d0c9ee75203bc1ffbcc16cba8d704660, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: d0e994e669081a53a86118fff061c6c8, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 74ae90f881b44228e3c7423625c2cde9, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 06ad0b79c2f0844be8d17a47c6f0be15, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: f6b504d4604eea44a3c62ba847a6bfaa, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 5e3c3b08237529d0ddd8671fd21f7653, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: ef63e687185c1992a88676dbd87dde3e, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 234d250280c501a1960099496f4bbd3c, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 1b8a6629f8cd6c29cdb9dfc45ddebc44, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 1a04b0301de1da308fa1877a1137ef89, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: b3f05c3e7839919d15cd8d66210f7fa4, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: d0ca398a54ec38e219b5bef3d6c32af5, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 4c7c7dd2a138de0e9a3a899afdc0798f, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 2df866b9e3a1dc33fd7aa3ff0bf4bf43, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 6a8c04846dbb14603bedbae91f6e1ec7, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: c0d24d2c603b8fe1191b14626ec881bf, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 4946fdbe272772cfb5269523465d2309, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 084d7cd4dae39ac0cc75bb7ecb6f0760, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: dab5c7d4c32e743048dfca98e2d5914f, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: dc42784cf147c0c48a680349fa168899, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 1344c3c82d62a2a41a3576d8abb8e3ea, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: a6ab26f978db1804db7360ea00e6a7ad, type: 3}
+- Class: 115
+  Script: {instanceID: 0}
+- Class: 134
+  Script: {instanceID: 0}
+- Class: 135
+  Script: {instanceID: 0}
+- Class: 136
+  Script: {instanceID: 0}
+- Class: 137
+  Script: {instanceID: 0}
+- Class: 167
+  Script: {instanceID: 0}
+- Class: 198
+  Script: {instanceID: 0}
+- Class: 199
+  Script: {instanceID: 0}
+- Class: 212
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+- Class: 222
+  Script: {instanceID: 0}
+- Class: 223
+  Script: {instanceID: 0}
+- Class: 224
+  Script: {instanceID: 0}
+- Class: 241
+  Script: {instanceID: 0}
+- Class: 243
+  Script: {instanceID: 0}
+- Class: 245
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers:
+- AssemblyName: Assembly-CSharp
+  ClassName: CL_Prop/PropAudioEffect
+- AssemblyName: Assembly-CSharp
+  ClassName: Damageable/DamageEffect
+- AssemblyName: Assembly-CSharp
+  ClassName: DarkMachine.AI.AISightComponent
+- AssemblyName: Assembly-CSharp
+  ClassName: DarkMachine.AI.AITargetComponent
+- AssemblyName: Assembly-CSharp
+  ClassName: DarkMachine.AI.AITargetComponent/AITarget
+- AssemblyName: Assembly-CSharp
+  ClassName: DenizenAttackModule_Basic
+- AssemblyName: Assembly-CSharp
+  ClassName: ENT_Hitbox/HealthStateEvent
+- AssemblyName: Assembly-CSharp
+  ClassName: FXManager/FXData
+- AssemblyName: Assembly-CSharp
+  ClassName: FXManager/ParticleTracerInfo
+- AssemblyName: Assembly-CSharp
+  ClassName: GameEntity/EntityBuff
+- AssemblyName: Assembly-CSharp
+  ClassName: HandholdModule_SoftParent
+- AssemblyName: Assembly-CSharp
+  ClassName: HandholdModule_Timer
+- AssemblyName: Assembly-CSharp
+  ClassName: Item
+- AssemblyName: Assembly-CSharp
+  ClassName: Projectile/HitEffect
+- AssemblyName: Assembly-CSharp
+  ClassName: SpawnTable/SpawnSettings
+- AssemblyName: PrefabBaker
+  ClassName: PrefabLightMapBaker.LightInfo
+- AssemblyName: Unity.Mathematics
+  ClassName: Unity.Mathematics.float3
+- AssemblyName: Unity.Mathematics
+  ClassName: Unity.Mathematics.float4
+- AssemblyName: Unity.Mathematics
+  ClassName: Unity.Mathematics.quaternion
+- AssemblyName: Unity.Splines
+  ClassName: UnityEngine.Splines.BezierKnot
+- AssemblyName: Unity.Splines
+  ClassName: UnityEngine.Splines.KnotLinkCollection
+- AssemblyName: Unity.Splines
+  ClassName: UnityEngine.Splines.Spline
+- AssemblyName: Unity.Splines
+  ClassName: UnityEngine.Splines.Spline/MetaData
+- AssemblyName: Unity.Splines
+  ClassName: UnityEngine.Splines.SplineDataDictionary`1
+- AssemblyName: UnityEngine.CoreModule
+  ClassName: UnityEngine.Events.ArgumentCache
+- AssemblyName: UnityEngine.CoreModule
+  ClassName: UnityEngine.Events.PersistentCallGroup
+- AssemblyName: UnityEngine.CoreModule
+  ClassName: UnityEngine.Events.PersistentListenerMode
+- AssemblyName: UnityEngine.CoreModule
+  ClassName: UnityEngine.Events.UnityEvent
+- AssemblyName: UnityEngine.CoreModule
+  ClassName: UnityEngine.Events.UnityEvent`1
+- AssemblyName: UnityEngine.CoreModule
+  ClassName: UnityEngine.Vector3
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.MaskableGraphic/CullStateChangedEvent
+Assets:
+- Assets/formods/rebargun/Sprites/1.png
+- Assets/formods/rebargun/Materials/bunkersheet_01_0.png
+- Assets/formods/rebargun/Sprites/Roach/PRoach_Ruby_Sheet_13.asset
+- Assets/formods/rebargun/Sprites/Roach/Pink_Roach_Ruby_Sheet.png
+- Assets/formods/rebargun/Sprites/Binding_Icon_BG_Outline.png
+- Assets/formods/rebargun/Sprites/PerkCard_Frame_Basic.png
+- Assets/formods/rebargun/Sprites/Roach/PRoach_Ruby_Sheet_14.asset
+- Assets/formods/rebargun/Sprites/Perk_Icon_Trinket_Biosuit_Locked.png
+- Assets/formods/rebargun/Sounds/wrevload.ogg
+- Assets/formods/rebargun/Sprites/Binding_Icon_HalfStamina.png
+- Assets/formods/rebargun/Prefabs/Overlay.prefab
+- Assets/formods/rebargun/Prefabs/RemoveSuit.prefab
+- Assets/formods/rebargun/Sprites/Binding_Icon_BG 1.png
+- Assets/formods/rebargun/Sprites/Roach/PRoach_Ruby_Sheet_6.asset
+- Assets/formods/rebargun/Sprites/Binding_Icon_BG.png
+- Assets/formods/rebargun/Sprites/Perk_Icon_Trinket_Chalk_Outline.png
+- Assets/formods/rebargun/Sprites/Roach/PRoach_Ruby_Sheet_15.asset
+- Assets/formods/rebargun/Sprites/Item_Hands_Flaregun_Ammo_0.asset
+- Assets/formods/rebargun/Prefabs/Particle-Shoot.prefab
+- Assets/formods/rebargun/Sprites/Perk_Icon_Trinket_Chalk.png
+- Assets/formods/rebargun/Sprites/Binding_Icon_BG_Outline 1.png
+- Assets/formods/rebargun/Sprites/Perk_Icon_Trinket_Roach_Locked.png
+- Assets/formods/rebargun/Sounds/RemoveSound.ogg
+- Assets/formods/rebargun/Sprites/PerkCard_GorillaArms.png
+- Assets/formods/rebargun/Prefabs/Muzzle.prefab
+- Assets/formods/rebargun/Sprites/flaregun2.png
+- Assets/formods/rebargun/Sprites/Trinket_Chalkbag_HandItem.png
+- Assets/formods/rebargun/Sprites/bait/using.png
+- Assets/formods/rebargun/Sprites/Binding_Icon_HalfStamina_Outline.png
+- Assets/formods/rebargun/Prefabs/Particle-Hit.prefab
+- Assets/formods/rebargun/Sprites/Roach/PRoach_Ruby_Sheet_5.asset
+- Assets/formods/rebargun/Sprites/Roach/PRoach_Ruby_Sheet_9.asset
+- Assets/formods/rebargun/Sprites/bait.png
+- Assets/formods/rebargun/Levels/m6_core_prodalt.prefab
+- Assets/formods/rebargun/Sprites/vend_rebammo.png
+- Assets/formods/rebargun/Sprites/Roach/PRoach_Ruby_Sheet_10.asset
+- Assets/formods/rebargun/Sprites/Roach/PRoach_Ruby_Sheet_17.asset
+- Assets/formods/rebargun/Sprites/bait/idle.png
+- Assets/formods/rebargun/Sprites/Inventory_Pouch_01.png
+- Assets/formods/rebargun/Prefabs/Item_Flaregun.prefab
+- Assets/formods/rebargun/Sprites/Roach/PRoach_Ruby_Sheet_2.asset
+- Assets/formods/rebargun/Sprites/vend_rebgun.png
+- Assets/formods/rebargun/Sprites/prog_rebgun.png
+- Assets/formods/rebargun/Sprites/Roach/PRoach_Ruby_Sheet_8.asset
+- Assets/formods/rebargun/Sprites/4.png
+- Assets/formods/rebargun/Sprites/Perk_Icon_GorillaArms.png
+- Assets/formods/rebargun/Sprites/Roach/PRoach_Ruby_Sheet_12.asset
+- Assets/formods/rebargun/Materials/DEN_Gemroach_Base_Low.png
+- Assets/formods/rebargun/Sprites/Binding_Icon_HalfStamina 1.png
+- Assets/formods/rebargun/Sprites/2.png
+- Assets/formods/rebargun/Sprites/Roach/PRoach_Ruby_Sheet_1.asset
+- Assets/formods/rebargun/Sprites/3.png
+- Assets/formods/rebargun/Sprites/Roach/PRoach_Ruby_Sheet_3.asset
+- Assets/formods/rebargun/Sprites/FlaregunAmmoSpinSheet.png
+- Assets/formods/rebargun/Sprites/Roach/PRoach_Ruby_Sheet_4.asset
+- Assets/formods/rebargun/Sprites/prog_rebammo.png
+- Assets/formods/rebargun/Sprites/Roach/PRoach_Ruby_Sheet_7.asset
+- Assets/formods/rebargun/Sprites/Perk_Icon_Trinket_Roach.png
+- Assets/formods/rebargun/Sprites/Roach/PRoach_Ruby_Sheet_11.asset
+- Assets/formods/rebargun/Sprites/FlaregunAmmoSpin.mat
+- Assets/formods/rebargun/Sounds/wrevfire.ogg
+- Assets/formods/rebargun/Sprites/Perk_Icon_Trinket_Biosuit.png
+- Assets/formods/rebargun/Materials/bunkersheet_01.png
+- Assets/formods/rebargun/Sprites/Item_Hands_Flaregun_Ammo_1.asset
+- Assets/formods/rebargun/Sprites/Roach/PRoach_Ruby_Sheet_0.asset
+- Assets/formods/rebargun/Sprites/Roach/PRoach_Ruby_Sheet_16.asset
+Dependencies: []
