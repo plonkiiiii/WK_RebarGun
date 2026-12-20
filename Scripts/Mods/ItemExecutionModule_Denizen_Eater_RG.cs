@@ -75,34 +75,38 @@ namespace WKRebarGun.Scripts.Mods
             if (this.sleeping)
             {
                 this.sleepTime -= Time.deltaTime;
-                if(this.sleepLength - this.sleepTime < 1f) 
+                if (this.denizenAnimator)
                 {
-                    this.denizenAnimator.PlayInFixedTime("Flip_Start", 0, (this.sleepLength - this.sleepTime) % this.denizenAnimator.GetCurrentAnimatorStateInfo(0).length);
-                }
-                else
-                {
-                    if (this.sleepLength - this.sleepTime > this.sleepLength - 1)
+                    if (this.sleepLength - this.sleepTime < 1f)
                     {
-                        this.denizenAnimator.PlayInFixedTime("Flip_Start 0", 0, ((this.sleepLength-this.sleepTime)-(this.sleepLength-1)) % this.denizenAnimator.GetCurrentAnimatorStateInfo(0).length);
+                        this.denizenAnimator.PlayInFixedTime("Flip_Start", 0, (this.sleepLength - this.sleepTime) % this.denizenAnimator.GetCurrentAnimatorStateInfo(0).length);
                     }
                     else
                     {
-                        this.denizenAnimator.PlayInFixedTime("Flip_Playidle", 0, (this.sleepTime * 0.25f) % this.denizenAnimator.GetCurrentAnimatorStateInfo(0).length);
+                        if (this.sleepLength - this.sleepTime > this.sleepLength - 1)
+                        {
+                            this.denizenAnimator.PlayInFixedTime("Flip_Start 0", 0, ((this.sleepLength - this.sleepTime) - (this.sleepLength - 1)) % this.denizenAnimator.GetCurrentAnimatorStateInfo(0).length);
+                        }
+                        else
+                        {
+                            this.denizenAnimator.PlayInFixedTime("Flip_Playidle", 0, (this.sleepTime * 0.25f) % this.denizenAnimator.GetCurrentAnimatorStateInfo(0).length);
+                        }
                     }
                 }
                 return;
             }
-            else
             if (this.item.GetDropObject(true).TryGetComponent<Denizen>(out denizen))
             {
                 if (denizen.dead)
                 {
                     return;
                 }
+                if (!this.denizenAnimator) this.denizenAnimator = ((DEN_BasicDenizen)denizen).animator;
                 denizen.damageable = !(this.item.inBag || Inventory.instance.itemHands.ToList().Find(x => x.currentItem == item) != null);
                 if (this.item.InBag())
                 {
-                    this.denizenAnimator.SetBool("Grounded", true);
+                    if(this.denizenAnimator)
+                        this.denizenAnimator.SetBool("Grounded", true);
                 }
                 if (this.injected && this.item.InBag())
                 {
