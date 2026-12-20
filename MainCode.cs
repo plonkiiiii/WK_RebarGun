@@ -1,15 +1,12 @@
 ﻿using BepInEx;
 using BepInEx.Configuration;
 using HarmonyLib;
-using Pathfinding.ECS;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Reflection;
 using TMPro;
-using Unity.Collections.LowLevel.Unsafe;
 using UnityEngine;
-using UnityEngine.Events;
 using UnityEngine.SceneManagement;
 using WKRebarGun.Scripts;
 using WKRebarGun.Scripts.Mods;
@@ -163,13 +160,38 @@ namespace WKRebarGun
                 spawner.Spawn(MainCode.customPrefabs["Item_Artifact_Bugbait"]);
             }
         }
-        public bool setup = false;
+        public static void MakeBright(GameObject obj)
+        {
+            Renderer[] rends = obj.GetComponentsInChildren<Renderer>(true);
+            for (int i = 0; i < rends.Length; i++)
+            {
+                List<Material> mats = new();
+                Material mat = null;
+                foreach (Material m in rends[i].sharedMaterials)
+                {
+                    mats.Add(Instantiate(m));
+                }
+                mat = rends[i].sharedMaterial;
+                foreach (Material m in mats)
+                {
+                    m.SetFloat("_Bright", 1f);
+                }
+                mat.SetFloat("_Bright", 1f);
+                rends[i].sharedMaterial = mat;
+                rends[i].sharedMaterials = mats.ToArray();
+                rends[i].material = mat;
+                rends[i].materials = mats.ToArray();
+            }
+        }
 
         public static bool FindByName<T>(List<T> list, string name, out T result) where T : UnityEngine.Object
         {
             result = list.Find(x => x.name == name);
             return result != null;
         }
+
+        public static bool setup = false;
+
         public void SetupPrefabs()
         {
             if (setup) return;
@@ -812,17 +834,8 @@ namespace WKRebarGun
             //commands
             ///////////////////////////////////////////////////////////////////////////////////////////////
 
-            GameObject lift = FetchFromBundle<GameObject>("Prefabs/Forklift/VEH_Forklift.prefab");
-
-            foreach (Renderer r in lift.GetComponentsInChildren<Renderer>(true))
-            {
-                foreach (Material m in r.sharedMaterials)
-                {
-                    m.SetFloat("_Bright", 1f);
-                }
-                r.sharedMaterial.SetFloat("_Bright", 1f);
-            }
-
+            MakeBright(FetchFromBundle<GameObject>("Prefabs/Forklift/VEH_Forklift.prefab"));
+            //MakeBright(FetchFromBundle<GameObject>("Prefabs/Forklift/Prop_Pallet.prefab"));
 
             commands.Add(
                 new

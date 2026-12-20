@@ -1,16 +1,16 @@
 ManifestFileVersion: 0
 UnityVersion: 6000.3.9f1
-CRC: 2201351388
+CRC: 2433598563
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: cb79bc456660326f80ee9aa2fe279a01
+    Hash: 4d32bd953bf8d8df35ac10cd070d3845
   TypeTreeHash:
     serializedVersion: 2
-    Hash: 37aeb686587089696a3c1c1dc7ac7966
+    Hash: 90b1e36b4a40e8c4822fee0efa5907bd
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: 4dfd7499309d30305c9b2bf575a28fdd
+    Hash: 193fe5e1994063fab69a558c6d5b369f
 HashAppended: 0
 ClassTypes:
 - Class: 1
@@ -137,6 +137,8 @@ ClassTypes:
   Script: {fileID: 11500000, guid: d0e994e669081a53a86118fff061c6c8, type: 3}
 - Class: 114
   Script: {fileID: 11500000, guid: 74ae90f881b44228e3c7423625c2cde9, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: ce948855a7155ec45849537716bb69fd, type: 3}
 - Class: 114
   Script: {fileID: 11500000, guid: 06ad0b79c2f0844be8d17a47c6f0be15, type: 3}
 - Class: 114
@@ -338,6 +340,7 @@ Assets:
 - Assets/formods/rebargun/Sprites/3.png
 - Assets/formods/rebargun/Sprites/Roach/PRoach_Ruby_Sheet_3.asset
 - Assets/formods/rebargun/Sprites/FlaregunAmmoSpinSheet.png
+- Assets/formods/rebargun/Prefabs/Forklift/Prop_Pallet.prefab
 - Assets/formods/rebargun/Sprites/Roach/PRoach_Ruby_Sheet_4.asset
 - Assets/formods/rebargun/Sprites/prog_rebammo.png
 - Assets/formods/rebargun/Sprites/Roach/PRoach_Ruby_Sheet_7.asset
