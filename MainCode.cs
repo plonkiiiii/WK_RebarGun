@@ -73,6 +73,22 @@ namespace WKRebarGun
         };
 
         public static Dictionary<string, M_Level> customLevels = new();
+
+        public class Command
+        {
+            public string name;
+            public Action<string[]> action;
+            public bool cheat = true;
+            public Command(string name, Action<string[]> action, bool cheat = true)
+            {
+                this.name = name;
+                this.action = action;
+                this.cheat = cheat;
+            }
+        }
+
+        public static List<Command> commands = new();
+
         public static bool HasUpgrade(string upg, string fac = "GLOBAL")
         {
             return customUpgrades[upg].IsOwned(fac);
@@ -375,6 +391,7 @@ namespace WKRebarGun
             roachMod.explosivePrefab = oldMod.explosivePrefab;
             roachMod.domesticationHungerTimer = 60f;
             roachMod.foodThreshold = 0.25f;
+            roachMod.sleepLength = 30f;
             roachItem.executionModules = new() { roachMod };
             roachItem.data ??= new() { "15\n", "hunger:0" };
             roachItem.dataModules ??= new();
@@ -791,6 +808,34 @@ namespace WKRebarGun
                 perk.modules.Add(module);
             }*/
 
+            ///////////////////////////////////////////////////////////////////////////////////////////////
+            //commands
+            ///////////////////////////////////////////////////////////////////////////////////////////////
+
+            GameObject lift = FetchFromBundle<GameObject>("Prefabs/Forklift/VEH_Forklift.prefab");
+
+            foreach (Renderer r in lift.GetComponentsInChildren<Renderer>(true))
+            {
+                foreach (Material m in r.sharedMaterials)
+                {
+                    m.SetFloat("_Bright", 1f);
+                }
+                r.sharedMaterial.SetFloat("_Bright", 1f);
+            }
+
+
+            commands.Add(
+                new
+                (
+                    "forklift", 
+                    (_) => 
+                    { 
+                        Instantiate(FetchFromBundle<GameObject>("Prefabs/Forklift/VEH_Forklift.prefab"), 
+                        player.transform.position + player.transform.forward * 5, player.transform.rotation); 
+                    },
+                    false
+                )
+                );
 
             ///////////////////////////////////////////////////////////////////////////////////////////////
             //database bullshi

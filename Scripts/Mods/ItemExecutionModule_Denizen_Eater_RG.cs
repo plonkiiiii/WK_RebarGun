@@ -33,6 +33,8 @@ namespace WKRebarGun.Scripts.Mods
                 barkRate = this.barkRate,
                 explosivePrefab = this.explosivePrefab,
                 foodThreshold = this.foodThreshold,
+                sleepLength = this.sleepLength,
+                sleepTime = this.sleepTime,
             };
         }
 
@@ -40,6 +42,7 @@ namespace WKRebarGun.Scripts.Mods
         public override void OnPickup()
         {
             base.OnPickup();
+            this.sleepTime = 0f;
         }
 
         // Token: 0x06001070 RID: 4208 RVA: 0x0007F40C File Offset: 0x0007D60C
@@ -52,6 +55,16 @@ namespace WKRebarGun.Scripts.Mods
             CL_GameManager.gMan.allowScores = false;
         }
 
+        float sleepTime = 0f;
+        public float sleepLength = 30f;
+        bool sleeping
+        {
+            get
+            {
+                return this.sleepTime > 0f;
+            }
+        }
+
         // Token: 0x06001071 RID: 4209 RVA: 0x0007F478 File Offset: 0x0007D678
         public override void Execute()
         {
@@ -59,6 +72,27 @@ namespace WKRebarGun.Scripts.Mods
             int.TryParse(this.item.GetFirstDataStringByType("foodeaten", false), out this.foodEaten);
             bool flag = this.item.InInventory();
             Denizen denizen;
+            if (this.sleeping)
+            {
+                this.sleepTime -= Time.deltaTime;
+                if(this.sleepLength - this.sleepTime < 1f) 
+                {
+                    this.denizenAnimator.PlayInFixedTime("Flip_Start", 0, (this.sleepLength - this.sleepTime) % this.denizenAnimator.GetCurrentAnimatorStateInfo(0).length);
+                }
+                else
+                {
+                    if (this.sleepLength - this.sleepTime > this.sleepLength - 1)
+                    {
+                        this.denizenAnimator.PlayInFixedTime("Flip_Start 0", 0, ((this.sleepLength-this.sleepTime)-(this.sleepLength-1)) % this.denizenAnimator.GetCurrentAnimatorStateInfo(0).length);
+                    }
+                    else
+                    {
+                        this.denizenAnimator.PlayInFixedTime("Flip_Playidle", 0, (this.sleepTime * 0.25f) % this.denizenAnimator.GetCurrentAnimatorStateInfo(0).length);
+                    }
+                }
+                return;
+            }
+            else
             if (this.item.GetDropObject(true).TryGetComponent<Denizen>(out denizen))
             {
                 if (denizen.dead)
@@ -68,7 +102,7 @@ namespace WKRebarGun.Scripts.Mods
                 denizen.damageable = !(this.item.inBag || Inventory.instance.itemHands.ToList().Find(x => x.currentItem == item) != null);
                 if (this.item.InBag())
                 {
-                    ((DEN_BasicDenizen)denizen).animator.SetBool("Grounded", true);
+                    this.denizenAnimator.SetBool("Grounded", true);
                 }
                 if (this.injected && this.item.InBag())
                 {
@@ -159,6 +193,7 @@ namespace WKRebarGun.Scripts.Mods
                             {
                                 if (currentFoodTarget.itemData.HasTag("staminabooster"))
                                 {
+                                    if (currentFoodTarget.itemData.HasTag("pills")) this.sleepTime = this.sleepLength;
                                     HandItem_Buff buffitem = Instantiate(currentFoodTarget.itemData.handItemAsset) as HandItem_Buff;
                                     CL_CameraControl.Shake.Invoke(0.115f);
                                     buffitem.buff.Initialize();

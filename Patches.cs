@@ -22,6 +22,15 @@ namespace WKRebarGun
             MainCode.instance.SetupPrefabs();
         }
 
+        [HarmonyPostfix, HarmonyPatch(typeof(CommandConsole), nameof(CommandConsole.Awake))]
+        public static void SetupCommands()
+        {
+            foreach (Command c in commands)
+            {
+                CommandConsole.instance.RegisterCommand(c.name, c.action, c.cheat);
+            }
+        }
+
         [HarmonyPrefix, HarmonyPatch(typeof(HandItem_Shoot), nameof(HandItem_Shoot.Shoot))]
         public static bool ReplaceFlareGunFire(HandItem_Shoot __instance)
         {

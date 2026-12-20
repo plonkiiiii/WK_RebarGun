@@ -1,16 +1,16 @@
 ManifestFileVersion: 0
 UnityVersion: 6000.3.9f1
-CRC: 10681523
+CRC: 2201351388
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: c23b768f2e6274f23baf47bf3d2db5fe
+    Hash: cb79bc456660326f80ee9aa2fe279a01
   TypeTreeHash:
     serializedVersion: 2
-    Hash: 96dfc27ef6853067f976943e2d3d97e3
+    Hash: 37aeb686587089696a3c1c1dc7ac7966
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: 583d3cc0639986c3cf715bb3750534fa
+    Hash: 4dfd7499309d30305c9b2bf575a28fdd
 HashAppended: 0
 ClassTypes:
 - Class: 1
@@ -58,11 +58,15 @@ ClassTypes:
 - Class: 114
   Script: {fileID: 11500000, guid: d06ff527efda9b869e2b36c05277a538, type: 3}
 - Class: 114
+  Script: {fileID: 11500000, guid: 30bbf016812dc6fbf995729b85856ab5, type: 3}
+- Class: 114
   Script: {fileID: 11500000, guid: 69bd7ae2e3c65c6e900c49e488dfb287, type: 3}
 - Class: 114
   Script: {fileID: 11500000, guid: ff69ac01ca1c394bbbfe8b12d44ae53f, type: 3}
 - Class: 114
   Script: {fileID: 11500000, guid: a2ec89eed325d19e3fa90ffbbf027941, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 1e2901ace16242410778d1ff3bc5c01a, type: 3}
 - Class: 114
   Script: {fileID: 11500000, guid: d7bd8d162695164403162c3089db99cd, type: 3}
 - Class: 114
@@ -122,6 +126,8 @@ ClassTypes:
 - Class: 114
   Script: {fileID: 11500000, guid: c44b27683f863e15745378acae138651, type: 3}
 - Class: 114
+  Script: {fileID: 11500000, guid: 4e1044295a772a6a16a132b9bb2994ea, type: 3}
+- Class: 114
   Script: {fileID: 11500000, guid: c2b3e124d7feb43b3fe4f676046e5750, type: 3}
 - Class: 114
   Script: {fileID: 11500000, guid: 5b62db1f74a598975b3fc6bc803b44e1, type: 3}
@@ -170,6 +176,10 @@ ClassTypes:
 - Class: 114
   Script: {fileID: 11500000, guid: 1344c3c82d62a2a41a3576d8abb8e3ea, type: 3}
 - Class: 114
+  Script: {fileID: 11500000, guid: c06f9ed4a8d72300be9345b78506d87e, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: a7e901dfa5865cd3ebb791e7da472159, type: 3}
+- Class: 114
   Script: {fileID: 11500000, guid: a6ab26f978db1804db7360ea00e6a7ad, type: 3}
 - Class: 115
   Script: {instanceID: 0}
@@ -180,6 +190,8 @@ ClassTypes:
 - Class: 136
   Script: {instanceID: 0}
 - Class: 137
+  Script: {instanceID: 0}
+- Class: 146
   Script: {instanceID: 0}
 - Class: 167
   Script: {instanceID: 0}
@@ -204,6 +216,8 @@ ClassTypes:
 - Class: 245
   Script: {instanceID: 0}
 SerializeReferenceClassIdentifiers:
+- AssemblyName: Assembly-CSharp
+  ClassName: CL_HoldLever/SnapPoint
 - AssemblyName: Assembly-CSharp
   ClassName: CL_Prop/PropAudioEffect
 - AssemblyName: Assembly-CSharp
@@ -234,6 +248,8 @@ SerializeReferenceClassIdentifiers:
   ClassName: Projectile/HitEffect
 - AssemblyName: Assembly-CSharp
   ClassName: SpawnTable/SpawnSettings
+- AssemblyName: Assembly-CSharp
+  ClassName: VEH_Driveable/WheelGroups
 - AssemblyName: PrefabBaker
   ClassName: PrefabLightMapBaker.LightInfo
 - AssemblyName: Unity.Mathematics
@@ -283,6 +299,7 @@ Assets:
 - Assets/formods/rebargun/Sprites/Roach/PRoach_Ruby_Sheet_6.asset
 - Assets/formods/rebargun/Sprites/Binding_Icon_BG.png
 - Assets/formods/rebargun/Sprites/Perk_Icon_Trinket_Chalk_Outline.png
+- Assets/formods/rebargun/Prefabs/Forklift/VEH_Forklift.prefab
 - Assets/formods/rebargun/Sprites/Roach/PRoach_Ruby_Sheet_15.asset
 - Assets/formods/rebargun/Sprites/Item_Hands_Flaregun_Ammo_0.asset
 - Assets/formods/rebargun/Prefabs/Particle-Shoot.prefab
