@@ -166,7 +166,6 @@ namespace WKRebarGun.Scripts.Mods
             }
             float num;
             float.TryParse(this.item.GetFirstDataStringByType("hunger", false), out num);
-            float hunger = num;
             if (player.HasPerk("Perk_Trinket_Woolly"))
             {
                 Perk perk = player.GetPerk("Perk_Trinket_Woolly");
