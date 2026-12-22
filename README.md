@@ -16,3 +16,4 @@ Step two:<br>
 -- Artifact: Bugbait - Summons a moth to slowly move you in your view direction, and cancels any of your pre-existing velocity. 30 seconds of "stamina", with a minimum of 5 to start using. Regenerates at 0.5/s when not using.<br>
 - Binding: Android Hell - Spawns Core androids in a lot of places<br>
 - Binding: Mutation - Forces you to hold and use a nerfed Barnacle Grapple<br>
+- Level: Mass Production Test 01 Rework - Adds new paths and more hazards (the pseudopods are broken because the systems are too small)<br>
