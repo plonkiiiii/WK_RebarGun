@@ -371,6 +371,7 @@ namespace WKRebarGun
             roachPerk.id = "Perk_Trinket_Woolly";
             roachPerk.perkType = Perk.PerkType.trinket;
             roachPerk.spawnPool = Perk.PerkPool.never;
+            roachPerk.modules = new() { new PerkModule_Gubby() };
 
             Trinket roachTrink = new();
 
@@ -392,7 +393,7 @@ namespace WKRebarGun
             roachItem.handItemAsset = hRoach;
             roachItem.itemAsset = roachObj;
             roachItem.interactType = Item.InteractType.roach;
-            roachItem.itemTags = new() { "roach", "denizen", "woolly", "fuzzy", "trinket" };
+            roachItem.itemTags = new() { "roach", "denizen", "woolly", "fuzzy", "trinket", "savewithdisk", "contraband" };
             roachItem.itemTag = "trinket";
             roachItem.pickupSounds = roachObj.itemData.pickupSounds;
             roachItem.pocketable = true;
@@ -442,12 +443,6 @@ namespace WKRebarGun
                 CL_AssetManager.GetItemObjectPrefab("Item_Food_Fruit"), 
                 CL_AssetManager.GetItemObjectPrefab("Item_Food_Fruit")
             };
-
-            ItemExecutionModule_PerkAdder padder = new();
-            padder.GetPerks = new() { roachPerk };
-            padder.onEnterInventory = true;
-
-            roachItem.executionModules.Add(padder);
 
             roachTrink.icon = FetchFromBundle<Sprite>("Sprites/Perk_Icon_Trinket_Roach.png");
             roachTrink.lockIcon = FetchFromBundle<Sprite>("Sprites/Perk_Icon_Trinket_Roach_Locked.png");

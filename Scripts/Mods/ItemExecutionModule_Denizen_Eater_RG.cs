@@ -45,19 +45,22 @@ namespace WKRebarGun.Scripts.Mods
             this.sleepTime = 0f;
         }
 
+        public static ItemExecutionModule_Denizen_Eater_RG instance;
+
         // Token: 0x06001070 RID: 4208 RVA: 0x0007F40C File Offset: 0x0007D60C
         public override void Initialize(Item i)
         {
             base.Initialize(i);
+            instance = this;
             Transform transform = this.item.GetDropObject(true).transform;
             this.denizenAnimator = transform.GetComponentInChildren<Animator>();
             this.skinnedMeshRenderer = transform.GetComponentInChildren<SkinnedMeshRenderer>();
             DisableScore();
         }
 
-        float sleepTime = 0f;
+        public float sleepTime { get; private set; } = 0f;
         public float sleepLength = 30f;
-        bool sleeping
+        public bool sleeping
         {
             get
             {
@@ -71,6 +74,10 @@ namespace WKRebarGun.Scripts.Mods
             base.Execute();
             int.TryParse(this.item.GetFirstDataStringByType("foodeaten", false), out this.foodEaten);
             bool flag = this.item.InInventory();
+
+            if (!player.HasPerk("Perk_Trinket_Woolly")) 
+                player.AddPerk(customPerks["Perk_Trinket_Woolly"], 1, false);
+
             Denizen denizen;
             if (this.sleeping)
             {
