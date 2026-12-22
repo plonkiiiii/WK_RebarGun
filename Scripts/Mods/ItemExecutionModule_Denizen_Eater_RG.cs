@@ -68,6 +68,16 @@ namespace WKRebarGun.Scripts.Mods
             }
         }
 
+        public float hunger
+        {
+            get
+            {
+                float num;
+                float.TryParse(this.item.GetFirstDataStringByType("hunger", false), out num);
+                return num;
+            }
+        }
+
         // Token: 0x06001071 RID: 4209 RVA: 0x0007F478 File Offset: 0x0007D678
         public override void Execute()
         {
