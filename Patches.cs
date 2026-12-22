@@ -861,7 +861,7 @@ namespace WKRebarGun
             BuffContainer.Buff pillBuff = __instance.buff.buffs.Find(x => x.id == "pilled");
             if (pillBuff != null)
             {
-                BarnacleHandBarnacle.instance.barnacle.tempStaminaBoost += Mathf.Min(10f, 15f-BarnacleHandBarnacle.instance.barnacle.tempStaminaBoost);
+                BarnacleHandBarnacle.instance.barnacle.tempStaminaBoost += Mathf.Min(20f*pillBuff.maxAmount, 15f-BarnacleHandBarnacle.instance.barnacle.tempStaminaBoost);
             }
             BuffContainer.Buff gripBuff = __instance.buff.buffs.Find(x => x.id == "addGripStrength");
             if (gripBuff != null)
