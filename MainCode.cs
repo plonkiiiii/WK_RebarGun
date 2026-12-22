@@ -422,8 +422,8 @@ namespace WKRebarGun
             roachMod.barkRate = oldMod.barkRate;
             roachMod.explosivePrefab = oldMod.explosivePrefab;
             roachMod.domesticationHungerTimer = 60f;
-            roachMod.foodThreshold = 0.25f;
-            roachMod.sleepLength = 30f;
+            roachMod.foodThreshold = 0.33f;
+            roachMod.sleepLength = 45f;
             roachItem.executionModules = new() { roachMod };
             roachItem.data ??= new() { "15\n", "hunger:0" };
             roachItem.dataModules ??= new();
