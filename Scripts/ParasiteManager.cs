@@ -48,7 +48,7 @@ namespace WKRebarGun
             hunger += Time.deltaTime;
             if (hunger > 0f)
             {
-                srend.color = Color.Lerp(new Color(1, 0.6f, 1, 1), Color.red, (hunger / maxHunger));
+                srend.color = Color.Lerp(Color.white, Color.red, (hunger / maxHunger));
                 spin.updateTime = Mathf.Lerp(1f, 0.1f, (hunger / maxHunger));
                 text.text = "[";
                 for (int i = 0; i < 10f; i++)

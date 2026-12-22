@@ -142,7 +142,7 @@ namespace WKRebarGun
                 meatSprite.transform.localPosition = new(0.11f, 0.22f, 0);
             }
             if(stamina > minRecoveryStamina)
-                meatSprite.color = Color.Lerp(meatSprite.color, Color.Lerp(Color.red, new Color(1, 0.6f, 1, 1), (stamina-minRecoveryStamina) / module.maxCharge), 0.1f);
+                meatSprite.color = Color.Lerp(meatSprite.color, Color.Lerp(Color.red, Color.white, (stamina-minRecoveryStamina) / module.maxCharge), 0.1f);
             else
                 meatSprite.color = Color.Lerp(meatSprite.color, new((float)Math.Sin(stamina*360f/module.rechargeRate), 0, 0, 1f), 0.1f);
             meatSprite.sprite = t >= 0.25f ? sprites[1] : sprites[0];

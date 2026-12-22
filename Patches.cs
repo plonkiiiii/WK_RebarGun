@@ -601,8 +601,8 @@ namespace WKRebarGun
             for (int i = 0; i < s.staminaRenderers.Count; i++)
             {
                 SpriteRenderer spriteRenderer = s.staminaRenderers[i];
-                Color color = Color.Lerp(new Color(1, 0.6f, 1, 1), Color.red, s.staminaRendererCurve.Evaluate((float)(i + 1) / (float)s.staminaRenderers.Count));
-                spriteRenderer.color = Color.Lerp(DarkMachineCrayons.skyBlue, Color.Lerp(color, new Color(1, 0.6f, 1, 1), s.curStamina / s.maxStamina), 1f - s.tempStaminaBoost * (Mathf.Sin(Time.time * 2f) / 2f + 0.5f));
+                Color color = Color.Lerp(Color.white, Color.red, s.staminaRendererCurve.Evaluate((float)(i + 1) / (float)s.staminaRenderers.Count));
+                spriteRenderer.color = Color.Lerp(DarkMachineCrayons.skyBlue, Color.Lerp(color, Color.white, s.curStamina / s.maxStamina), 1f - s.tempStaminaBoost * (Mathf.Sin(Time.time * 2f) / 2f + 0.5f));
             }
             if (!s.isGrappling && s.curStamina < s.minimumRecoveryStamina)
             {
