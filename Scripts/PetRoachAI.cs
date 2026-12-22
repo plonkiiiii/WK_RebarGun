@@ -5,6 +5,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using UnityEngine;
+using static WKRebarGun.MainCode;
 
 namespace WKRebarGun.Scripts
 {
@@ -108,11 +109,8 @@ namespace WKRebarGun.Scripts
                 }
                 tick++;
                 if (closestItem == null) return;
-                if (CL_GameManager.gMan)
-                {
-                    CL_GameManager.gMan.allowScores = false;
-                }
-                e.SetNavigationTargetPosition(closestItem.transform.position);
+				DisableScore();
+				e.SetNavigationTargetPosition(closestItem.transform.position);
                 if (teleportTimer > 30f)
                 {
                     e.transform.position = Vector3.Lerp(e.transform.position, closestItem.transform.position, 0.9f);

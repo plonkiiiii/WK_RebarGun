@@ -267,7 +267,7 @@ namespace WKRebarGun
             MainCode.instance?.DoBarnaclePerkThing(__instance.HasPerk("bind_grapple"));
             if (__instance.HasPerk("bind_androids"))
             {
-                CL_GameManager.gMan.allowScores = false;
+                DisableScore();
             }
         }
 
@@ -298,7 +298,7 @@ namespace WKRebarGun
             info.amount *= 0.25f;
             string comment = "This makes it ONLY disable scores if the player is damaged. yada yada if the player doesn't get damaged it's like they don't have it blah blah blah i wrote it like 50 times already";
             if (CL_GameManager.gMan)
-                CL_GameManager.gMan.allowScores = false;
+                DisableScore();
         }
 
         public static void StripSuit(Vector3 force = default(Vector3))
@@ -1640,7 +1640,7 @@ namespace WKRebarGun
                 {
                     player.RemovePerk("Perk_Item_Heavy");
                 }
-                CL_GameManager.gMan.allowScores = false;
+                DisableScore();
             }
         }
 
@@ -1663,7 +1663,7 @@ namespace WKRebarGun
             }
             if (customLevels.ContainsKey(__instance.levelName))
             {
-                CL_GameManager.gMan.allowScores = false;
+                DisableScore();
             }
         }
         [HarmonyPrefix, HarmonyPatch(typeof(CL_GameManager), nameof(CL_GameManager.LoadIn))]
@@ -1679,7 +1679,7 @@ namespace WKRebarGun
                 if (Inventory.instance?.HasItemWithTag("eveD.RebarGun.Item") == true)
                     return;
             }
-            __instance.allowScores = true;
+            //__instance.allowScores = true;
         }
         [HarmonyPrefix]
         [HarmonyPatch(typeof(DEN_Pseudopod), nameof(DEN_Pseudopod.OnEnable))]
@@ -1713,7 +1713,7 @@ namespace WKRebarGun
             r.value = 40;
             r.tradeEvent = new();
             r.tradeEvent.m_PersistentCalls.m_Calls = new() { r1.tradeEvent.m_PersistentCalls.m_Calls[2], r1.tradeEvent.m_PersistentCalls.m_Calls[1] };
-            r.tradeEvent.AddListener(() => { player.AddPerk(customPerks["Judgement"]); CL_GameManager.gMan.allowScores = false; __instance.gameObject.SetActive(false); });
+            r.tradeEvent.AddListener(() => { player.AddPerk(customPerks["Judgement"]); DisableScore(); __instance.gameObject.SetActive(false); });
             r.paymentObject = new();
             r.paymentPerk = new();
             r.rewardType = ENV_RhoAltar.SacrificeReward.RewardType.perk;

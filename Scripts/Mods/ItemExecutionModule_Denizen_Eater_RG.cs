@@ -52,7 +52,7 @@ namespace WKRebarGun.Scripts.Mods
             Transform transform = this.item.GetDropObject(true).transform;
             this.denizenAnimator = transform.GetComponentInChildren<Animator>();
             this.skinnedMeshRenderer = transform.GetComponentInChildren<SkinnedMeshRenderer>();
-            CL_GameManager.gMan.allowScores = false;
+            DisableScore();
         }
 
         float sleepTime = 0f;

@@ -19,7 +19,7 @@ namespace WKRebarGun
         {
             string comment = "This makes it disable scores ONLY if the gun is picked up. I don't really think it's that much of an issue to have scores enabled if the player never picks up the gun, because if they don't pick it up it's pretty much the same as if the gun mod isn't even installed.";
             if (CL_GameManager.gMan)
-                CL_GameManager.gMan.allowScores = false;
+                DisableScore();
         }
 
         public void OnEnable()

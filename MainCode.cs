@@ -192,6 +192,15 @@ namespace WKRebarGun
 
         public static bool setup = false;
 
+        public static void DisableScore()
+        {
+            CL_Leaderboard.WK_Leaderboard_Core.disableLeaderboards = true;
+        }
+        public static void EnableScore()
+        {
+            CL_Leaderboard.WK_Leaderboard_Core.disableLeaderboards = false;
+        }
+
         public void SetupPrefabs()
         {
             if (setup) return;
@@ -923,9 +932,14 @@ namespace WKRebarGun
 
         public void OnSceneLoad(Scene scene, LoadSceneMode mode)
         {
-            if (SceneManager.GetActiveScene().name == "Playground")
+            switch (SceneManager.GetActiveScene().name)
             {
-                ModifyPlayground();
+                case "Playground":
+                    ModifyPlayground();
+                    break;
+                case "Main-Menu":
+                    EnableScore();
+                    break;
             }
         }
 
@@ -1006,7 +1020,7 @@ namespace WKRebarGun
                         BarnacleHandBarnacle.instance.setStamina = stamina <= -1f ? BarnacleHandBarnacle.instance.maxStamina : stamina;
                         h.handModel.gameObject.AddComponent<BarnacleHand>();
                         h.currentItem.itemTags.Add("grappleBinding");
-                        CL_GameManager.gMan.allowScores = false;
+                        DisableScore();
                         break;
                     }
                 }

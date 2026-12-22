@@ -33,7 +33,7 @@ namespace WKRebarGun.Scripts.Mods
             {
                 this.perk.player.AddPerk(this.replacementPerk, 1, true);
                 this.perk.RemoveFromPlayer();
-                CL_GameManager.gMan.allowScores = false;
+                DisableScore();
             }
             base.Update();
         }

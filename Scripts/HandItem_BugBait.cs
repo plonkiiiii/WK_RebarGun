@@ -112,7 +112,7 @@ namespace WKRebarGun
             base.Use();
             if (CL_GameManager.gMan)
             {
-                CL_GameManager.gMan.allowScores = false;
+                DisableScore();
             }
             if (stamina <= minRecoveryStamina) return;
             beingUsed = true;
