@@ -14,6 +14,10 @@ namespace WKRebarGun.Scripts.Mods
                 return "";
             }
             ItemExecutionModule_Denizen_Eater_RG eater = ItemExecutionModule_Denizen_Eater_RG.instance;
+            if (eater.dead)
+            {
+                return "<color=red>Dead</color>";
+            }
             string eaten = "<color=#ed66eb>" + eater.foodEaten.ToString() + "</color>";
             string sleepTime = "\r\n<color=#ff8888>" + Mathf.RoundToInt(((float)eater.hunger / (float)eater.domesticationHungerTimer) * 100f) + "%</color>";
             if (eater.sleeping)

@@ -492,7 +492,7 @@ namespace WKRebarGun
             sins.title = "Guilt";
             sins.description = "You feel as though you could've done something differently." +
                 "\r\n(-) 10% Higher gravity" +
-                "\r\n(-) -1 Move speed";
+                "\r\n(-) 40% Lower sprint speed";
 
             sins.name = "Perk_Sins";
 

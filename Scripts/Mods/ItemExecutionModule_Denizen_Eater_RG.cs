@@ -78,13 +78,23 @@ namespace WKRebarGun.Scripts.Mods
             }
         }
 
+        public bool dead;
+
         // Token: 0x06001071 RID: 4209 RVA: 0x0007F478 File Offset: 0x0007D678
         public override void Execute()
         {
             base.Execute();
+            if (dead)
+            {
+                return;
+            }
             int.TryParse(this.item.GetFirstDataStringByType("foodeaten", false), out this.foodEaten);
             bool flag = this.item.InInventory();
-
+            if (player.HasPerk("Perk_Trinket_Woolly"))
+            {
+                Perk perk = player.GetPerk("Perk_Trinket_Woolly");
+                perk.barValue = 1 - (hunger / domesticationHungerTimer);
+            }
             if (!player.HasPerk("Perk_Trinket_Woolly")) 
                 player.AddPerk(customPerks["Perk_Trinket_Woolly"], 1, false);
 
@@ -116,6 +126,12 @@ namespace WKRebarGun.Scripts.Mods
             {
                 if (denizen.dead)
                 {
+                    this.dead = true;
+                    if (player.HasPerk("Perk_Trinket_Woolly"))
+                    {
+                        Perk perk = player.GetPerk("Perk_Trinket_Woolly");
+                        perk.barValue = 0f;
+                    }
                     return;
                 }
                 if (!this.denizenAnimator) this.denizenAnimator = ((DEN_BasicDenizen)denizen).animator;
@@ -166,11 +182,6 @@ namespace WKRebarGun.Scripts.Mods
             }
             float num;
             float.TryParse(this.item.GetFirstDataStringByType("hunger", false), out num);
-            if (player.HasPerk("Perk_Trinket_Woolly"))
-            {
-                Perk perk = player.GetPerk("Perk_Trinket_Woolly");
-                perk.barValue = 1-(hunger/domesticationHungerTimer);
-            }
             if (this.item.InBag())
             {
                 Transform transform = this.item.GetDropObject(true).transform;
