@@ -1713,7 +1713,7 @@ namespace WKRebarGun
             r.value = 40;
             r.tradeEvent = new();
             r.tradeEvent.m_PersistentCalls.m_Calls = new() { r1.tradeEvent.m_PersistentCalls.m_Calls[2], r1.tradeEvent.m_PersistentCalls.m_Calls[1] };
-            r.tradeEvent.AddListener(() => { player.AddPerk(customPerks["Judgement"]); DisableScore(); __instance.gameObject.SetActive(false); });
+            r.tradeEvent.AddListener(() => { player.AddPerk(customPerks["Judgement"]); DisableScore(); __instance.currentTrades++; });
             r.paymentObject = new();
             r.paymentPerk = new();
             r.rewardType = ENV_RhoAltar.SacrificeReward.RewardType.perk;
