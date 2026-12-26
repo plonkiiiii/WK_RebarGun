@@ -103,6 +103,14 @@ namespace WKRebarGun.Scripts.Mods
             base.OnDestroy(p);
         }
 
+        float damageRes
+        {
+            get
+            {
+                return (getbuff("damageResist") == 0 ? 1 : getbuff("damageResist"));
+            }
+        }
+
         // Token: 0x06000B9E RID: 2974 RVA: 0x0005EA90 File Offset: 0x0005CC90
         public override void Update()
         {
@@ -130,7 +138,7 @@ namespace WKRebarGun.Scripts.Mods
                     flag3 = true;
                 }
             }
-            if (player.health * (1f + (getbuff("damageResist") == 0 ? 0 : (getbuff("damageResist")-1f))) < this.flightDamageRate)
+            if (player.health < this.flightDamageRate)
             {
                 flag2 = false;
                 flag3 = false;
@@ -153,12 +161,14 @@ namespace WKRebarGun.Scripts.Mods
                         vector += this.perk.player.cam.transform.forward * this.flySpeed * Time.deltaTime;
                         vector += this.perk.player.cam.transform.up * (Mathf.Sin(Time.time * this.ySinFrequency + this.ySinOffset) * this.ySinAmplitude) * Time.deltaTime;
                         this.perk.player.DamageGripStrength(this.flightStaminaDrainRate * Time.deltaTime, false);
-                        this.perk.player.Damage(Damageable.DamageInfo.CreateDamageInfo(this.flightDamageRate * Time.deltaTime, this.flightDamageType, new List<string> { "NoEffects" }, null));
+                        //this.perk.player.Damage(Damageable.DamageInfo.CreateDamageInfo(this.flightDamageRate * Time.deltaTime * damageRes, this.flightDamageType, new List<string> { "NoEffects" }, null));
+                        this.perk.player.health -= this.flightDamageRate * Time.deltaTime;
                     }
                     else
                     {
                         this.perk.player.DamageGripStrength(this.flightStaminaDrainRate * Time.deltaTime * 0.5f, false);
-                        this.perk.player.Damage(Damageable.DamageInfo.CreateDamageInfo(this.flightDamageRate * Time.deltaTime * 0.5f, this.flightDamageType, new List<string> { "NoEffects" }, null));
+                        //this.perk.player.Damage(Damageable.DamageInfo.CreateDamageInfo(this.flightDamageRate * Time.deltaTime * 0.5f * damageRes, this.flightDamageType, new List<string> { "NoEffects" }, null));
+                        this.perk.player.health -= this.flightDamageRate * Time.deltaTime;
                     }
                     if (!this.isFlying)
                     {
@@ -172,7 +182,8 @@ namespace WKRebarGun.Scripts.Mods
             else if (!flag2 && this.isFlying)
             {
                 this.perk.player.DamageGripStrength(3f, false);
-                this.perk.player.Damage(Damageable.DamageInfo.CreateDamageInfo(0.5f, "rho"));
+                this.perk.player.Damage(Damageable.DamageInfo.CreateDamageInfo(0f, "rho"));
+                this.perk.player.health -= 0.5f;
                 this.isFlying = false;
             }
             else
