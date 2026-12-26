@@ -8,10 +8,7 @@ namespace WKRebarGun.Scripts.Mods
     {
         public float getbuff(string id)
         {
-            if (!id.ToLower().Contains("divide"))
-                return (player.curBuffs.GetBuff(id));
-            else
-                return (player.curBuffs.GetBuff(id));
+            return player.curBuffs.GetBuff(id);
         }
 
         public float stamMult
@@ -132,6 +129,11 @@ namespace WKRebarGun.Scripts.Mods
                 {
                     flag3 = true;
                 }
+            }
+            if (player.health * (1f + (getbuff("damageResist") == 0 ? 0 : (getbuff("damageResist")-1f))) < this.flightDamageRate)
+            {
+                flag2 = false;
+                flag3 = false;
             }
             if (InputManager.GetButton("Jump").Pressed)
             {
